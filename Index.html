@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>WhatsApp Contact Cleaner</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>WhatsApp Contact Cleaner</h1>
+
+  <p class="subtitle">
+    Maximum 3000 Indian contacts paste karein
+  </p>
+
+  <textarea
+    id="input"
+    placeholder="Example:
+
+0
+Bobby Sir SVDA
+other
+9963900277
+
+0
+Haritha Travels
+other
+9989302938"
+  ></textarea>
+
+  <button id="cleanBtn">
+    Clean Contacts & Remove Duplicates
+  </button>
+
+  <div id="status"></div>
+
+  <div class="result" id="resultBox">
+
+    <h2>Clean WhatsApp Contact List</h2>
+
+    <textarea
+      id="output"
+      readonly
+      placeholder="Clean contacts yahan show honge..."
+    ></textarea>
+
+    <button class="copyBtn" id="copyBtn">
+      Copy Clean List
+    </button>
+
+  </div>
+
+  <div class="note">
+    Asli contact name aur number retain rahenge. Duplicate numbers remove honge.
+    WhatsApp account verification API add hone ke baad sirf registered numbers final list me rahenge.
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
